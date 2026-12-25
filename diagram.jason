@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "author": "Smart Ambulance",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "board-esp32-devkit-c-v4", "id": "esp", "top": 0, "left": 0, "attrs": {} },
+    {
+      "type": "board-ssd1306",
+      "id": "oled1",
+      "top": -120,
+      "left": 180,
+      "attrs": { "i2cAddress": "0x3c" }
+    },
+    { "type": "wokwi-potentiometer", "id": "pot1", "top": 180, "left": -140, "attrs": {} },
+    { "type": "wokwi-slide-switch", "id": "swA", "top": 42.8, "left": -140.9, "attrs": {} },
+    { "type": "wokwi-slide-switch", "id": "swB", "top": 100, "left": -140, "attrs": {} },
+    { "type": "wokwi-led", "id": "l1_r", "top": -110, "left": -130, "attrs": { "color": "red" } },
+    {
+      "type": "wokwi-led",
+      "id": "l1_y",
+      "top": -110,
+      "left": -90,
+      "attrs": { "color": "yellow" }
+    },
+    { "type": "wokwi-led", "id": "l1_g", "top": -110, "left": -50, "attrs": { "color": "green" } },
+    { "type": "wokwi-led", "id": "l2_r", "top": -40, "left": -130, "attrs": { "color": "red" } },
+    {
+      "type": "wokwi-led",
+      "id": "l2_y",
+      "top": -42,
+      "left": -92.2,
+      "attrs": { "color": "yellow" }
+    },
+    { "type": "wokwi-led", "id": "l2_g", "top": -40, "left": -50, "attrs": { "color": "green" } },
+    { "type": "wokwi-buzzer", "id": "bz1", "top": 160, "left": 180, "attrs": { "volume": "0.1" } }
+  ],
+  "connections": [
+    [ "oled1:GND", "esp:GND.2", "black", [] ],
+    [ "oled1:VCC", "esp:3V3", "red", [] ],
+    [ "oled1:SDA", "esp:21", "blue", [] ],
+    [ "oled1:SCL", "esp:22", "yellow", [] ],
+    [ "pot1:GND", "esp:GND.1", "black", [] ],
+    [ "pot1:VCC", "esp:3V3", "red", [] ],
+    [ "pot1:SIG", "esp:34", "green", [] ],
+    [ "swA:1", "esp:3V3", "red", [] ],
+    [ "swA:2", "esp:32", "purple", [] ],
+    [ "swA:3", "esp:GND.1", "black", [] ],
+    [ "swB:1", "esp:3V3", "red", [] ],
+    [ "swB:2", "esp:33", "orange", [] ],
+    [ "swB:3", "esp:GND.1", "black", [] ],
+    [ "l1_r:A", "esp:25", "red", [] ],
+    [ "l1_r:C", "esp:GND.1", "black", [] ],
+    [ "l1_y:A", "esp:26", "yellow", [] ],
+    [ "l1_y:C", "esp:GND.1", "black", [] ],
+    [ "l1_g:A", "esp:27", "green", [] ],
+    [ "l1_g:C", "esp:GND.1", "black", [] ],
+    [ "l2_r:A", "esp:14", "red", [] ],
+    [ "l2_r:C", "esp:GND.1", "black", [] ],
+    [ "l2_y:A", "esp:12", "yellow", [] ],
+    [ "l2_y:C", "esp:GND.1", "black", [] ],
+    [ "l2_g:A", "esp:13", "green", [] ],
+    [ "l2_g:C", "esp:GND.1", "black", [] ],
+    [ "bz1:1", "esp:15", "blue", [] ],
+    [ "bz1:2", "esp:GND.2", "black", [] ]
+  ],
+  "dependencies": {}
+}
