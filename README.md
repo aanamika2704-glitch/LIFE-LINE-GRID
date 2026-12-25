@@ -44,5 +44,14 @@ Future Improvements
 
 - Hardware integration
 - Real-time GPS testing
+
+## Wokwi Simulation
+
+The embedded system prototype is simulated using Wokwi.
+
+- Circuit Configuration: diagram.json
+- Source Code: sketch.ino
+
+[Open LIFE-LINE GRID on Wokwi](https://wokwi.com/projects/483916381600331777)
 - Traffic signal controller integration
 - Hospital data integration
